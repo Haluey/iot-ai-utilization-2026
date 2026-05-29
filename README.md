@@ -68,3 +68,33 @@ IoT 개발자과정 AI 활용법
     - 자료 많이 입력할 수록 성능 업
     - 질문 구체적으로
     - "~처럼 만들어줘" 스타일 프롬프트 적용성 좋음
+
+## Ollama
+
+### 
+
+### VSCode + Ollama + Continue 확장 연동
+
+1. Ollama 설치 확인
+
+    ```powershell
+    > ollama --version
+    ollama version is 0.24.0
+    ```
+
+2. VS Code 설치확인
+
+3. 코딩에 포커스를 맞춘 Ollama 모델 pull받기
+    - qwen2.5-coder:7b
+
+4. VS Code에 continue 확장을 설치
+
+5. 화면 보기?
+    - continue 기본화면. continue.dev
+    - 
+    - 
+
+6. Ollama 서버 확인
+
+7. Download Chat model 터미널 복사 클릭, 실행
+

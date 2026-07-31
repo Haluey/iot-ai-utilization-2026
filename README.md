@@ -96,5 +96,12 @@ IoT 개발자과정 AI 활용법
 
 6. Ollama 서버 확인
 
-7. Download Chat model 터미널 복사 클릭, 실행
+7. Download Chat model 터미널 복사 클릭 후 실행
 
+8. 설치확인 - 다음 진행
+
+9. Download Autocomplete model 터미널 복사 클릭 후 실행
+
+10. Download 하나더
+
+11. Connect 버튼 클릭
